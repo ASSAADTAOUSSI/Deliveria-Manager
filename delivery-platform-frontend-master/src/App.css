@@ -1,0 +1,145 @@
+:root {
+  --primary-purple: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --primary-pink: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --primary-blue: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --card-bg: #ffffff;
+  --page-bg: #ffffff;
+}
+
+.dark-mode {
+  --card-bg: #1f2937;
+  --page-bg: #111827;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text-primary, #111827);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.gradient-purple {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.gradient-pink {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.gradient-blue {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  margin-bottom: 30px;
+  background: var(--card-bg);
+  transition: background-color 0.3s ease;
+}
+
+.card-header-gradient {
+  border-radius: 15px 15px 0 0 !important;
+  color: white;
+  padding: 20px;
+}
+
+.btn-gradient {
+  border: none;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.status-badge {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.status-PENDING { background-color: #ffc107; color: #000; }
+.status-CONFIRMED { background-color: #17a2b8; color: #fff; }
+.status-IN_DELIVERY { background-color: #007bff; color: #fff; }
+.status-DELIVERED { background-color: #28a745; color: #fff; }
+.status-CANCELLED { background-color: #dc3545; color: #fff; }
+.status-ASSIGNED { background-color: #ffc107; color: #000; }
+.status-IN_PROGRESS { background-color: #007bff; color: #fff; }
+.status-COMPLETED { background-color: #28a745; color: #fff; }
+.status-FAILED { background-color: #dc3545; color: #fff; }
+
+.page-container {
+  min-height: 100vh;
+  padding-top: 80px;
+  padding-bottom: 50px;
+}
+
+.stats-card {
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+  background: var(--card-bg);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Dark Mode Styles for Bootstrap Components */
+.dark-mode .table {
+  color: var(--text-primary);
+  background-color: var(--card-bg);
+}
+
+.dark-mode .table thead th {
+  background-color: var(--border-color);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.dark-mode .table tbody td {
+  border-color: var(--border-color);
+}
+
+.dark-mode .table-hover tbody tr:hover {
+  background-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.dark-mode .table-light {
+  background-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.dark-mode .card-body {
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+}
+
+.dark-mode .form-control {
+  background-color: var(--card-bg);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.dark-mode .form-control:focus {
+  background-color: var(--card-bg);
+  border-color: #667eea;
+  color: var(--text-primary);
+}
+
+.dark-mode .input-group-text {
+  background-color: var(--border-color);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.dark-mode .badge.bg-light {
+  background-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
